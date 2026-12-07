@@ -12,7 +12,10 @@
         "width": 800,
         "height": 90
       },
-      "config": {},
+      "config": {
+        "animationType": "fade-in",
+        "animationPreviewKey": 1
+      },
       "locked": false,
       "visible": true,
       "zIndex": 1,
@@ -185,7 +188,7 @@
   "templateId": "native_advanced",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796646962149_ku7im",
-    "updatedAt": "2026-12-07T12:36:07.738Z"
+    "revision": "rev_1796647189891_ii0q6",
+    "updatedAt": "2026-12-07T12:39:53.568Z"
   }
 }
