@@ -5209,7 +5209,7 @@
       "widgetId": "terminal-info",
       "name": "Terminal-info Widget",
       "position": {
-        "x": 280,
+        "x": 286,
         "y": 106
       },
       "size": {
@@ -5321,7 +5321,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796645045705_73kal",
-    "updatedAt": "2026-12-07T12:04:11.768Z"
+    "revision": "rev_1796645178393_or3kz",
+    "updatedAt": "2026-12-07T12:06:22.827Z"
   }
 }
